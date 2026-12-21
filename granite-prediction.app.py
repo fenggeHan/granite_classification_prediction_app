@@ -23,7 +23,8 @@ st.markdown(
 # 加载训练数据
 @st.cache_resource
 def load_data():
-    data = pd.read_csv('https://raw.githubusercontent.com/fenggeHan/granite_classification_prediction_app/refs/heads/main/1240shiyan%20-%20o.csv')
+    #data = pd.read_csv('https://raw.githubusercontent.com/fenggeHan/granite_classification_prediction_app/refs/heads/main/1240shiyan%20-%20o.csv')
+    data = pd.read_csv(' https://raw.githubusercontent.com/fenggeHan/granite_classification_prediction_app/refs/heads/main/1240shiyan%20-%20oo.csv')
     return data
 
 # 训练并返回模型
